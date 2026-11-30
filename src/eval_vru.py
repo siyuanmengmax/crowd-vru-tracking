@@ -7,7 +7,7 @@ from multiprocessing import Pool
 import numpy as np, pandas as pd
 from scipy.optimize import linear_sum_assignment
 HERE = os.path.dirname(os.path.abspath(__file__)); WORK = os.environ.get("WORK", f"{HERE}/work_vru")
-ANNOT = os.environ.get("ANNOT_DIR", os.path.join(HERE, "..", "annotations"))   # ignore-region review (Zenodo release)
+ANNOT = os.environ.get("ANNOT_DIR", os.path.join(HERE, "..", "annotations"))   # ignore-region review (available on request)
 RESULTS = os.environ.get("RESULTS", os.path.join(HERE, "..", "results")); os.makedirs(RESULTS, exist_ok=True)
 MATCH = float(os.environ.get("MATCH", 1.0))
 FILES = {"AB3DMOT": "AB3DMOT_matched.csv", "SinglePoint": "SinglePointUKF_matched.csv", "Immortal": "Immortal_matched.csv"}

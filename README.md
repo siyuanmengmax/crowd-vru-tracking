@@ -67,8 +67,9 @@ The detector weights are the OpenPCDet nuScenes VoxelNeXt model `cbgs_voxel0075_
   directories.
 - LUMPI (Busch et al., IEEE IV 2022), Measurements 4 and 6: set `LSRC` to the measurement folder and `LLABEL`
   to its `Label.csv`; for Measurement 6 also `LSENS` and `LCACHE=_m6` as in the commands below.
-- Ignore-region annotations (review decisions for the candidate tracks of every method): [Zenodo DOI to be added];
-  unpack into `annotations/` or set `ANNOT_DIR`.
+- Ignore-region annotations (review decisions for the candidate tracks of every method): available from the author
+  upon reasonable request; place them in `annotations/` or set `ANNOT_DIR`. The evaluation with the raw labels
+  (`eval_vru.py`) does not need them.
 
 ## Reproducing the paper
 

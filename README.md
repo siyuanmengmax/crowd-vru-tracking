@@ -2,7 +2,7 @@
 
 Code for the paper
 
-> S. Meng, *Reducing Identity Switches of Crowded Vulnerable Road Users from Roadside LiDAR without Site-Specific Labels*, manuscript submitted to *Advanced Engineering Informatics*.
+> S. Meng and C. Ai, *Reducing Identity Switches of Crowded Vulnerable Road Users from Roadside LiDAR without Site-Specific Labels*, manuscript submitted to *Advanced Engineering Informatics*.
 
 The method is a front end that sits between roadside LiDAR point clouds and an unchanged multi-object tracker.
 Every output vulnerable road user (VRU) is a foreground cluster or a part of one. Merged clusters are split at
@@ -130,7 +130,7 @@ Detector inference was not rerun for this check.
 
 ```bibtex
 @unpublished{meng_crowd_vru,
-  author = {Meng, Siyuan},
+  author = {Meng, Siyuan and Ai, Chengbo},
   title  = {Reducing Identity Switches of Crowded Vulnerable Road Users from Roadside {LiDAR} without Site-Specific Labels},
   note   = {Manuscript submitted to Advanced Engineering Informatics}
 }
